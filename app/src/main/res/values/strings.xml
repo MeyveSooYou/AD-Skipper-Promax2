@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ad Skipper Pro</string>
+    <string name="accessibility_service_desc">Detects and automatically clicks close/skip buttons on rewarded ads.</string>
+
+    <!-- Main Screen -->
+    <string name="title_brand_prefix">Ad</string>
+    <string name="title_brand_suffix">Skipper Pro</string>
+    <string name="status_skip_ads">Skip Ads</string>
+    <string name="status_active">Service Active &amp; Ready</string>
+    <string name="status_off">Service Off</string>
+    <string name="status_tap_to_enable">Tap to Enable</string>
+    <string name="total_skipped">Total Skipped Ads</string>
+    <string name="toast_enable_service">Please enable the Ad Skipper Pro accessibility service.</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Settings</string>
+    <string name="auto_skip_title">Auto Skip</string>
+    <string name="auto_skip_desc">Automatically click when ad close button is detected</string>
+    <string name="scan_interval_format">Scan Interval: %1$d sec</string>
+    <string name="region_selector_title">Add Ad Region (Resizable Overlay)</string>
+    <string name="region_selector_desc">Draw, resize and save a target region image</string>
+    <string name="saved_regions_title">Saved Region Templates (%1$d)</string>
+    <string name="saved_regions_empty">No saved region images yet. Tap above to add one.</string>
+    <string name="region_meta_format">Pos: %1$d,%2$d • %3$dx%4$d px</string>
+    <string name="region_interval_label">Check every %1$d sec</string>
+    <string name="region_similarity_label">Similarity threshold: %1$d%%</string>
+    <string name="action_delete">Delete</string>
+    <string name="whitelist_title">Target Apps (Whitelist)</string>
+    <string name="whitelist_all">Active on all apps</string>
+    <string name="whitelist_count">%1$d apps selected</string>
+    <string name="notifications_title">Active App Notifications</string>
+    <string name="notifications_desc">Show live timer and stop button when scanning</string>
+    <string name="language_title">Language</string>
+    <string name="language_auto">Auto (System Default)</string>
+    <string name="language_en">English</string>
+    <string name="language_tr">Türkçe</string>
+    <string name="theme_title">Theme</string>
+    <string name="theme_system">Auto (System)</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_light">Light</string>
+    <string name="dialog_theme_title">Select Theme</string>
+    <string name="about_title">About</string>
+    <string name="about_version">Ad Skipper Pro v1.3.7</string>
+    <string name="dialog_whitelist_title">Select Apps (Whitelist)</string>
+    <string name="dialog_language_title">Select Language</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="toast_apps_saved">%1$d apps selected.</string>
+    <string name="toast_overlay_permission">Please allow Display Over Other Apps permission.</string>
+    <string name="toast_region_saved">Region image saved successfully!</string>
+    <string name="toast_region_deleted">Region deleted.</string>
+    <string name="toast_region_failed">Could not capture screenshot. Make sure Accessibility is ON.</string>
+    <string name="toast_scan_stopped">Background scanning stopped.</string>
+
+    <!-- Custom Keywords -->
+    <string name="custom_keywords_title">Custom Text Triggers</string>
+    <string name="custom_keywords_desc">Edit or add words to click anywhere on screen</string>
+    <string name="custom_keywords_count">%1$d keywords active</string>
+    <string name="dialog_keywords_title">Edit Text Triggers</string>
+    <string name="dialog_keywords_hint">e.g. reklamı izle, watch ad, devam et</string>
+    <string name="dialog_keywords_helper">Separate each phrase with a comma or new line:</string>
+    <string name="toast_keywords_saved">Text triggers updated (%1$d).</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_name">Active Scanning Status</string>
+    <string name="notif_channel_desc">Shows live background scanning time with a quick stop button.</string>
+    <string name="notif_active_title">Ad Skipper Pro is Active</string>
+    <string name="notif_active_body">Monitoring %1$s • %2$s</string>
+    <string name="notif_action_stop">Stop</string>
+</resources>

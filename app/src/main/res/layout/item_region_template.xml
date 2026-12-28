@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/rounded_card_bg"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:layout_marginBottom="10dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:id="@+id/ivRegionThumb"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:scaleType="centerCrop"
+            android:background="@drawable/overlay_frame_bg"
+            android:padding="2dp" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="12dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvRegionTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Region #1"
+                android:textColor="@color/text_white"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvRegionMeta"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Pos: 0,0 • 120x120 px"
+                android:textColor="@color/text_muted"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnDeleteRegion"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:text="@string/action_delete"
+            android:textSize="11sp"
+            android:textColor="#FF5252"
+            android:backgroundTint="@color/bg_dark" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvItemInterval"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="Check every 2 sec"
+        android:textColor="@color/text_white"
+        android:textSize="12sp" />
+
+    <SeekBar
+        android:id="@+id/seekItemInterval"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:max="9"
+        android:progress="1"
+        android:thumbTint="@color/green_primary"
+        android:progressTint="@color/green_primary" />
+
+    <TextView
+        android:id="@+id/tvItemSimilarity"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text="Similarity threshold: 80%"
+        android:textColor="@color/text_white"
+        android:textSize="12sp" />
+
+    <SeekBar
+        android:id="@+id/seekItemSimilarity"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:max="49"
+        android:progress="30"
+        android:thumbTint="@color/green_primary"
+        android:progressTint="@color/green_primary" />
+</LinearLayout>

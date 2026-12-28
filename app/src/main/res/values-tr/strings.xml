@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ad Skipper Pro</string>
+    <string name="accessibility_service_desc">Ödüllü reklamlardaki kapatma ve atlama butonlarını otomatik algılar ve tıklar.</string>
+
+    <!-- Ana Ekran -->
+    <string name="title_brand_prefix">Ad</string>
+    <string name="title_brand_suffix">Skipper Pro</string>
+    <string name="status_skip_ads">Reklamları Atla</string>
+    <string name="status_active">Servis Aktif ve Hazır</string>
+    <string name="status_off">Servis Kapalı</string>
+    <string name="status_tap_to_enable">Dokunarak Aktifleştir</string>
+    <string name="total_skipped">Toplam Atlanan Reklam</string>
+    <string name="toast_enable_service">Lütfen Ad Skipper Pro erişilebilirlik servisini aktif edin.</string>
+
+    <!-- Ayarlar Ekranı -->
+    <string name="settings_title">Ayarlar</string>
+    <string name="auto_skip_title">Otomatik Geçiş</string>
+    <string name="auto_skip_desc">Reklam tespitinde otomatik tıkla</string>
+    <string name="scan_interval_format">Genel Tarama Aralığı: %1$d Saniye</string>
+    <string name="region_selector_title">Yeni Görsel Bölge Ekle (Boyutlanabilir)</string>
+    <string name="region_selector_desc">Taşı, boyutlandır ve hedef görseli kaydet</string>
+    <string name="saved_regions_title">Kayıtlı Görseller (%1$d)</string>
+    <string name="saved_regions_empty">Henüz kayıtlı görsel yok. Yukarıdan ekleyebilirsin.</string>
+    <string name="region_meta_format">Konum: %1$d,%2$d • %3$dx%4$d px</string>
+    <string name="region_interval_label">Kontrol süresi: %1$d sn</string>
+    <string name="region_similarity_label">Benzerlik eşiği: %%%1$d</string>
+    <string name="action_delete">Sil</string>
+    <string name="whitelist_title">Uygulama Seç (Whitelist)</string>
+    <string name="whitelist_all">Tüm uygulamalarda aktif</string>
+    <string name="whitelist_count">%1$d uygulama seçildi</string>
+    <string name="notifications_title">Çalışma Bildirimi</string>
+    <string name="notifications_desc">Tarama süresini ve durdurma butonunu bildirimde göster</string>
+    <string name="language_title">Dil (Language)</string>
+    <string name="language_auto">Otomatik (Sistem Dili)</string>
+    <string name="language_en">English</string>
+    <string name="language_tr">Türkçe</string>
+    <string name="theme_title">Tema</string>
+    <string name="theme_system">Otomatik (Sistem)</string>
+    <string name="theme_dark">Koyu (Siyah)</string>
+    <string name="theme_light">Açık (Beyaz)</string>
+    <string name="dialog_theme_title">Tema Seçin</string>
+    <string name="about_title">Hakkında</string>
+    <string name="about_version">Ad Skipper Pro v1.3.7</string>
+    <string name="dialog_whitelist_title">Uygulama Seç (Whitelist)</string>
+    <string name="dialog_language_title">Dil Seçin</string>
+    <string name="action_save">Kaydet</string>
+    <string name="action_cancel">İptal</string>
+    <string name="toast_apps_saved">%1$d uygulama seçildi.</string>
+    <string name="toast_overlay_permission">Lütfen Diğer Uygulamaların Üzerinde Göster iznini verin.</string>
+    <string name="toast_region_saved">Görsel bölgesi başarıyla kaydedildi!</string>
+    <string name="toast_region_deleted">Görsel silindi.</string>
+    <string name="toast_region_failed">Ekran görüntüsü alınamadı. Erişilebilirlik servisinin açık olduğundan emin olun.</string>
+    <string name="toast_scan_stopped">Arka plan taraması durduruldu.</string>
+
+    <!-- Özel Metin Tetikleyicileri -->
+    <string name="custom_keywords_title">Özel Yazı / İfade Listesi</string>
+    <string name="custom_keywords_desc">Ekranın her yerinde tıklanacak yazıları düzenle/ekle</string>
+    <string name="custom_keywords_count">%1$d ifade aktif</string>
+    <string name="dialog_keywords_title">Yazı / İfadeleri Düzenle</string>
+    <string name="dialog_keywords_hint">örn: reklamı izle, watch ad, devam et</string>
+    <string name="dialog_keywords_helper">Her ifadeyi virgül veya yeni satır ile ayırın:</string>
+    <string name="toast_keywords_saved">İfadeler güncellendi (%1$d).</string>
+
+    <!-- Bildirimler -->
+    <string name="notif_channel_name">Aktif Tarama Bildirimi</string>
+    <string name="notif_channel_desc">Arka plan tarama süresini ve hızlı durdurma butonunu gösterir.</string>
+    <string name="notif_active_title">Ad Skipper Pro Çalışıyor</string>
+    <string name="notif_active_body">%1$s taranıyor • %2$s</string>
+    <string name="notif_action_stop">Durdur</string>
+</resources>
